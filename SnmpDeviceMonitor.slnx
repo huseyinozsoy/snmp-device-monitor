@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/SnmpDeviceMonitor.Api/SnmpDeviceMonitor.Api.csproj" />
     <Project Path="src/SnmpDeviceMonitor.Cli/SnmpDeviceMonitor.Cli.csproj" />
     <Project Path="src/SnmpDeviceMonitor.Core/SnmpDeviceMonitor.Core.csproj" />
   </Folder>

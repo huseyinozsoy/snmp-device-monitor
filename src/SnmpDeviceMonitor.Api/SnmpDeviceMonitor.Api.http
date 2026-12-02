@@ -1,0 +1,16 @@
+@baseUrl = http://localhost:5080
+
+### All configured devices
+GET {{baseUrl}}/devices
+
+### System info of one device
+GET {{baseUrl}}/devices/switch-01
+
+### Interface table of one device
+GET {{baseUrl}}/devices/switch-01/interfaces
+
+### 404: no such device
+GET {{baseUrl}}/devices/unknown
+
+### 504: wrong community string, the agent stays silent
+GET {{baseUrl}}/devices/misconfigured
